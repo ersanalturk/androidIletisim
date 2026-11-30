@@ -1,0 +1,6 @@
+{
+  "name": "YakınAğ",
+  "description": "SIM kart, mobil internet veya modem olmadan iki Android telefon arasında Wi-Fi Direct ve Bluetooth ile doğrudan çevrimdışı mesajlaşma uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

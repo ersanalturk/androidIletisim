@@ -1,0 +1,82 @@
+<resources>
+    <string name="app_name">YakınAğ</string>
+    <string name="app_tagline">SIM ve İnternetsiz Doğrudan Mesajlaşma</string>
+    <string name="offline_badge_text">SIM Yok • Modem Yok • Doğrudan Radyo Ağı</string>
+
+    <!-- Transport Modes -->
+    <string name="transport_wifi_direct">Wi-Fi Direct</string>
+    <string name="transport_wifi_direct_desc">Yüksek hız, uzun menzil, metin ve fotoğraf</string>
+    <string name="transport_bluetooth">Bluetooth Direct</string>
+    <string name="transport_bluetooth_desc">Wi-Fi gerekmeden doğrudan radyo bağlantısı</string>
+
+    <!-- Device & Profile -->
+    <string name="my_device_label">Cihaz Adım</string>
+    <string name="edit_device_name_title">Görünür Cihaz Adı</string>
+    <string name="edit_device_name_hint">Diğer telefonlarda görünecek adınız</string>
+    <string name="save">Kaydet</string>
+    <string name="cancel">İptal</string>
+
+    <!-- Permissions & Radio Readiness -->
+    <string name="permissions_required_title">Yakın Cihaz İzni Gerekli</string>
+    <string name="permissions_required_body">İnternetsiz bağlantı kurmak için yakındaki telefonları tarama izni vermeniz gerekir.</string>
+    <string name="grant_permissions">İzinleri Ver</string>
+    <string name="wifi_disabled_title">Wi-Fi Açık Değil</string>
+    <string name="wifi_disabled_body">Bir modeme bağlanmanız gerekmez, ancak Wi-Fi Direct radyosunun açık olması gerekir.</string>
+    <string name="open_wifi_settings">Wi-Fi Ayarlarını Aç</string>
+    <string name="bluetooth_disabled_title">Bluetooth Açık Değil</string>
+    <string name="bluetooth_disabled_body">Bluetooth üzerinden mesajlaşmak için Bluetooth radyosunu etkinleştirin.</string>
+    <string name="enable_bluetooth">Bluetooth Aç</string>
+
+    <!-- Discovery & Scanning -->
+    <string name="scan_peers">Çevreyi Tara</string>
+    <string name="stop_scan">Taramayı Durdur</string>
+    <string name="scanning_active">Yakındaki telefonlar taranıyor…</string>
+    <string name="ready_to_scan">Bağlanmaya hazır</string>
+    <string name="create_wifi_group">Grup Kur (Host)</string>
+    <string name="remove_wifi_group">Grubu Kapat</string>
+    <string name="make_discoverable">Görünür Ol</string>
+    <string name="discovered_devices">Bulunan Cihazlar</string>
+    <string name="saved_chats">Önceki Sohbetler</string>
+    <string name="no_devices_found_title">Henüz Cihaz Bulunamadı</string>
+    <string name="no_devices_found_body">Diğer telefonda da YakınAğ uygulamasını açın ve aynı bağlantı modunu seçerek tarama başlatın.</string>
+    <string name="no_saved_chats">Henüz kayıtlı çevrimdışı sohbet yok</string>
+
+    <!-- Peer Status -->
+    <string name="status_available">Müsait</string>
+    <string name="status_invited">Davet Edildi</string>
+    <string name="status_connecting">Bağlanıyor…</string>
+    <string name="status_connected">Doğrudan Bağlı</string>
+    <string name="status_offline_history">Çevrimdışı • Geçmiş</string>
+    <string name="status_failed">Bağlantı Başarısız</string>
+    <string name="connect">Bağlan</string>
+    <string name="disconnect">Bağlantıyı Kes</string>
+    <string name="open_chat">Sohbeti Aç</string>
+
+    <!-- Chat Screen -->
+    <string name="type_message_hint">İnternetsiz mesaj yazın…</string>
+    <string name="send_message">Gönder</string>
+    <string name="attach_photo">Fotoğraf Gönder</string>
+    <string name="peer_typing">yazıyor…</string>
+    <string name="delivered">İletildi</string>
+    <string name="sent">Gönderildi</string>
+    <string name="sending">İletiliyor</string>
+    <string name="failed">Gönderilemedi</string>
+    <string name="back">Geri</string>
+    <string name="clear_chat">Sohbeti Temizle</string>
+    <string name="offline_banner_chat">Bu cihaz şu an bağlı değil. Eski mesajları okuyabilirsiniz; yeni mesaj için yeniden bağlanın.</string>
+    <string name="reconnect">Yeniden Bağlan</string>
+    <string name="photo_message_preview">[Fotoğraf]</string>
+    <string name="empty_chat_title">Doğrudan Hat Açık</string>
+    <string name="empty_chat_body">Gönderdiğiniz tüm mesajlar baz istasyonu veya modem olmadan doğrudan diğer telefona ulaşır.</string>
+
+    <!-- Quick Presets -->
+    <string name="quick_hello">Merhaba!</string>
+    <string name="quick_here">Buradayım</string>
+    <string name="quick_safe">Durumum güvenli</string>
+    <string name="quick_hear">Sesim geliyor mu?</string>
+    <string name="quick_low_battery">Şarjım azalıyor</string>
+
+    <!-- Guide -->
+    <string name="how_it_works">Nasıl Çalışır?</string>
+    <string name="guide_subtitle">İnternet, SIM kart veya Wi-Fi modem olmadan iki telefon nasıl haberleşir?</string>
+</resources>
